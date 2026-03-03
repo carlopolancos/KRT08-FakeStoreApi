@@ -1,0 +1,22 @@
+{
+  "address": {
+    "geolocation": {
+      "lat": "#regex ^-?\\d+\\.\\d+$",
+      "long": "#regex ^-?\\d+\\.\\d+$"
+    },
+    "city": "#string",
+    "street": "#string",
+    "number": "#number",
+    "zipcode": "#string"
+  },
+  "id": "#number",
+  "email": "#string",
+  "username": "#string",
+  "password": "#string",
+  "name": {
+    "firstname": "#string",
+    "lastname": "#string"
+  },
+  "phone": "#regex ^\\d-\\d{3}-\\d{3}-\\d{4}$",
+  "__v": "#number"
+}

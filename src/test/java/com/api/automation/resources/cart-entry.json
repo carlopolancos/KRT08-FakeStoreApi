@@ -1,0 +1,14 @@
+{
+    "id": 11,
+    "userId": 10,
+    "products": [
+        {
+            "id": 1,
+            "title": "Stone Tumbler",
+            "price": 75.69,
+            "description": "Batong Inuman",
+            "category": "Utensils",
+            "image": "https://chrissports.com/cdn/shop/files/g-s-gs_800x.png?v=1755056016"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "#number",
+  "userId": "#number",
+  "date": "#regex ^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+  "products": "#[] ##(productSchema)",
+  "__v": "#number"
+}
