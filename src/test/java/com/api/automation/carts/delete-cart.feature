@@ -1,7 +1,6 @@
 @regression @carts @delete
 Feature: To test DELETE end point of appliation
 
-	#Send and receive JSON
 	Scenario: To delete cart
 		* def getRandomId = function() { return Math.floor(Math.random() * 7) + 1; }
 		* def randomCartId = getRandomId();

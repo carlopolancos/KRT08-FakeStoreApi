@@ -13,3 +13,5 @@ mvn clean -P staging test "-Dkarate.options=--tags @post"
 mvn clean -P staging test "-Dkarate.options=--tags @delete"
 mvn clean -P staging test "-Dkarate.options=--tags @get"
 mvn clean -P staging test "-Dkarate.options=--tags @put"
+
+mvn clean test-compile gatling:test
